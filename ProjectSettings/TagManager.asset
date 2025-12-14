@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  - Coin
+  - Trap
+  - Key
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 3140741617
+    locked: 0
+  - name: Foreground
+    uniqueID: 1229026375
+    locked: 0
+  - name: Ground
+    uniqueID: 286646825
+    locked: 0
+  - name: Item
+    uniqueID: 2077784809
+    locked: 0
+  - name: Enemy
+    uniqueID: 598438719
+    locked: 0
+  - name: Player
+    uniqueID: 3225487437
+    locked: 0
+  - name: UI
+    uniqueID: 3186540815
+    locked: 0
